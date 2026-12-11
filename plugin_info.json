@@ -1,0 +1,42 @@
+{
+  "id": "adblock",
+  "name": "Katphi AdBlock",
+  "description": "Bloqueador de anuncios y rastreadores: bloqueo de red, ocultación de elementos y anuncios de YouTube, con EasyList, EasyPrivacy, EasyList Spanish y uBlock filters.",
+  "version": "1.0.1",
+  "author": "Katphi Team",
+  "category": "privacy",
+  "tags": [
+    "adblock",
+    "ads",
+    "anuncios",
+    "privacy",
+    "youtube",
+    "trackers"
+  ],
+  "price": 0,
+  "currency": "EUR",
+  "billing_cycle": "free",
+  "trial_days": 0,
+  "features": [
+    "Bloqueo de red con EasyList, EasyPrivacy, EasyList Spanish y uBlock filters",
+    "Ocultación de elementos (huecos de anuncios, banners, patrocinados)",
+    "Anuncios de YouTube eliminados de las respuestas del reproductor",
+    "Scriptlets anti-antiadblock de uBlock",
+    "Listas actualizadas cada 4 días",
+    "Sitios sin bloqueo y filtros propios"
+  ],
+  "dependencies": [],
+  "compatibility": ">=3.6.2",
+  "premium": false,
+  "icon": "shield",
+  "screenshots": [],
+  "permissions": [
+    "network",
+    "ui_modification"
+  ],
+  "min_browser_version": "3.6.2",
+  "max_browser_version": "999.0.0",
+  "changelog": {
+    "1.0.0": "Primera versión"
+  }
+}

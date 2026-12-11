@@ -1,0 +1,16 @@
+Listas de filtros incluidas en Katphi AdBlock
+=============================================
+
+Se distribuyen sin modificar y el plugin las actualiza desde su origen cada 4 días.
+
+- easylist.txt, easyprivacy.txt, easylistspanish.txt
+  Autores: The EasyList authors (https://easylist.to/)
+  Licencia: GNU GPL v3 o Creative Commons Attribution-ShareAlike 3.0, a elección
+  (https://easylist.to/pages/licence.html)
+
+- ublock-filters.txt, ublock-quick-fixes.txt
+  Autores: uBlock Origin / uAssets contributors (https://github.com/uBlockOrigin/uAssets)
+  Licencia: GNU GPL v3 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE)
+
+- katphi-extra.txt
+  Reglas propias de Katphi Browser.

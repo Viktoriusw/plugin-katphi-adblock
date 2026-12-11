@@ -1,0 +1,52 @@
+[Adblock Plus 2.0]
+! Title: Katphi AdBlock - reglas propias
+! Reglas de Katphi que complementan EasyList / uBlock filters.
+!
+! --- YouTube: red ---
+||youtube.com/pagead/
+||youtube.com/api/stats/ads
+||youtube.com/get_midroll_
+||youtube.com/ptracking
+||youtube.com/youtubei/v1/player/ad_break
+||googleads.g.doubleclick.net^
+||static.doubleclick.net/instream/ad_status.js
+||youtube.com/generate_204?*adformat
+!
+! --- YouTube: elementos ---
+youtube.com##ytd-ad-slot-renderer
+youtube.com##ytd-in-feed-ad-layout-renderer
+youtube.com##ytd-rich-item-renderer:has(> #content > ytd-ad-slot-renderer)
+youtube.com##ytd-rich-section-renderer:has(ytd-statement-banner-renderer)
+youtube.com##ytd-promoted-sparkles-web-renderer
+youtube.com##ytd-promoted-sparkles-text-search-renderer
+youtube.com##ytd-promoted-video-renderer
+youtube.com##ytd-display-ad-renderer
+youtube.com##ytd-compact-promoted-video-renderer
+youtube.com##ytd-companion-slot-renderer
+youtube.com##ytd-action-companion-ad-renderer
+youtube.com##ytd-player-legacy-desktop-watch-ads-renderer
+youtube.com##ytd-banner-promo-renderer
+youtube.com##ytd-statement-banner-renderer
+youtube.com##ytd-video-masthead-ad-v3-renderer
+youtube.com##ytd-primetime-promo-renderer
+youtube.com##ytd-search-pyv-renderer
+youtube.com##ytd-merch-shelf-renderer
+youtube.com##ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-ads"]
+youtube.com###masthead-ad
+youtube.com###player-ads
+youtube.com###panels > ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-ads"]
+youtube.com##.ytd-merch-shelf-renderer
+youtube.com##.ytp-ad-overlay-container
+youtube.com##.ytp-ad-overlay-slot
+youtube.com##.ytp-ad-image-overlay
+youtube.com##.ytp-ad-text-overlay
+youtube.com##.ytp-featured-product
+youtube.com##.ytp-suggested-action
+youtube.com##ytd-item-section-renderer:has(> #contents > ytd-ad-slot-renderer)
+youtube.com##ytm-promoted-sparkles-web-renderer
+youtube.com##ytm-companion-ad-renderer
+youtube.com##ytm-promoted-video-renderer
+youtube.com##ad-slot-renderer
+youtube.com##ytm-ad-slot-renderer
+youtube.com##ytd-enforcement-message-view-model
+youtube.com##tp-yt-paper-dialog:has(ytd-enforcement-message-view-model)
