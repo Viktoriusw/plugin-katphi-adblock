@@ -14,8 +14,6 @@
     "trackers"
   ],
   "price": 0,
-  "currency": "EUR",
-  "billing_cycle": "free",
   "trial_days": 0,
   "features": [
     "Bloqueo de red con EasyList, EasyPrivacy, EasyList Spanish y uBlock filters",
