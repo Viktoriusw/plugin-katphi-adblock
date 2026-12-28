@@ -1,8 +1,8 @@
 {
   "id": "adblock",
   "name": "Katphi AdBlock",
-  "description": "Bloqueador de anuncios y rastreadores: bloqueo de red, ocultación de elementos y anuncios de YouTube, con EasyList, EasyPrivacy, EasyList Spanish y uBlock filters.",
-  "version": "1.0.1",
+  "description": "Bloqueador de anuncios y rastreadores: bloqueo de red, ocultación de elementos, avisos de cookies y anuncios de YouTube, con EasyList, EasyList Cookie, EasyPrivacy, EasyList Spanish y uBlock filters.",
+  "version": "1.0.2",
   "author": "Katphi Team",
   "category": "privacy",
   "tags": [
@@ -35,6 +35,7 @@
   "min_browser_version": "3.6.2",
   "max_browser_version": "999.0.0",
   "changelog": {
+    "1.0.2": "Oculta los avisos de cookies con la lista EasyList Cookie, activa por defecto. No se aceptan: solo dejan de verse.",
     "1.0.0": "Primera versión"
   }
 }

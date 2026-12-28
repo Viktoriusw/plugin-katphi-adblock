@@ -34,7 +34,7 @@ from PySide6.QtGui import QAction
 from plugins.plugin_base import PluginBase, PluginMetadata
 
 PLUGIN_ID = "adblock"
-VERSION = "1.0.1"
+VERSION = "1.0.2"
 
 
 class AdBlockPlugin(PluginBase):

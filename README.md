@@ -5,7 +5,7 @@ Plugin gratuito para el navegador [Katphi](https://katphi.com).
 | | |
 |---|---|
 | Identificador | `adblock` |
-| Versión | 1.0.1 |
+| Versión | 1.0.2 |
 | Tipo | Gratuito (incluido en el navegador) |
 | Navegador mínimo | 3.6.2 |
 

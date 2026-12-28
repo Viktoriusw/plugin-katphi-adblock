@@ -48,6 +48,10 @@ FILTER_LISTS = (
     ("ublock_quick", "uBlock filters - Quick fixes",
      "https://ublockorigin.github.io/uAssets/filters/quick-fixes.txt",
      "ublock-quick-fixes.txt", True),
+    # 1.0.2: oculta los avisos de cookies (no se aceptan: sin consentimiento, sin cookies opcionales)
+    ("cookies", "EasyList Cookie (avisos de cookies)",
+     "https://ublockorigin.github.io/uAssets/thirdparties/easylist-cookies.txt",
+     "easylist-cookies.txt", True),
 )
 EXTRA_LIST = "katphi-extra.txt"  # reglas propias, siempre activas
 

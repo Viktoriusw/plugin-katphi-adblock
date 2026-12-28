@@ -8,7 +8,7 @@ _d = _os.path.dirname(_os.path.abspath(__file__))
 if _d not in _sys.path:
     _sys.path.insert(0, _d)
 
-__version__ = "1.0.1"
+__version__ = "1.0.2"
 __author__ = "Katphi Team"
 
 from .plugin import (  # noqa: E402
